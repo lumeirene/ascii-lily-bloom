@@ -10,7 +10,7 @@ Written in Python with pygame
 ![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-4084FF?style=for-the-badge&logo=python&logoColor=white)
 ![pygame](https://img.shields.io/badge/pygame-2.1%2B-4EB65C?style=for-the-badge)
 ![numpy](https://img.shields.io/badge/numpy-1.21%2B-FF8C1E?style=for-the-badge)
-[![by @lumeirene](https://img.shields.io/badge/by-%40lumeirene-F6F8FF?style=for-the-badge&labelColor=000000)](https://github.com/lumeirene)
+[![by @lumeirene](https://img.shields.io/badge/by-%40lumeirene-E091B5?style=for-the-badge&labelColor=000000)](https://github.com/lumeirene)
 
 <br>
 
